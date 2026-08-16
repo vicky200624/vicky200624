@@ -71,18 +71,12 @@ An end-to-end connected system bridging wireless communication with microcontrol
 
 ---
 
-## 🎯 Target Roles
-
-**Software Development Engineer (SDE) • AI/ML Engineer • Applied ML Developer • Systems / Platform Engineer**
-
----
-
 ## 📫 Connect & Collaborate
 
 - **GitHub:** [@vicky200624](https://github.com/vicky200624)
 - **LinkedIn:** https://www.linkedin.com/in/vignesh200624/
 - **Email:** vicky20062406@gmail.com
-- **portfolio:**https://vigneshkct.netlify.app/
+- **portfolio:** https://vigneshkct.netlify.app/
 
 ---
 
