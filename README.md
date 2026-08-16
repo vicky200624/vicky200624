@@ -72,7 +72,7 @@ An end-to-end connected system bridging wireless communication with microcontrol
 - **LinkedIn:** https://www.linkedin.com/in/vignesh200624/
 - **Email:** vicky20062406@gmail.com
 - **portfolio:** https://vigneshkct.netlify.app/
-- **Leetcode:** https://leetcode.com/u/vignesh242006/
+- **Leetcode:** https://leetcode.com/u/vignesh24062006/
 
 ---
 
