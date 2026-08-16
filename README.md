@@ -2,7 +2,7 @@
 
 ### Software Engineer | AI/ML Developer | Intelligent Systems Builder
 
-I am a software engineer and developer specializing in **Applied AI/ML, Intelligent Systems, and Full-Stack Development**. I focus on building scalable software architectures, autonomous agent workflows, and machine learning pipelines, with a deep understanding of low-level systems and edge hardware integration.
+I am a software engineer and developer specializing in **AI/ML, Intelligent Systems, and Full-Stack Development**. I focus on building scalable software architectures, autonomous agent workflows, and machine learning pipelines, with a deep understanding of low-level systems and edge hardware integration.
 
 ---
 
