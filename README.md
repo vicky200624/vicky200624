@@ -33,6 +33,18 @@ ROS 2 • Gazebo • RTOS & Embedded C (STM32) • Serial Protocols (UART, SPI, 
 
 ## ⭐ Featured Projects
 
+### 📈 InvestWise
+A smart financial tracking and investment platform designed to help users analyze data and make informed decisions. Built with a focus on clean architecture, scalable data processing, and user-centric features.
+* **Stack:** Full-Stack Development, Data Processing, API Integration
+
+### 🤖 MLOps Deployment & Monitoring Pipeline
+A robust Machine Learning Operations (MLOps) architecture designed to reliably deploy, monitor, and maintain ML models in production. Automates testing, versioning, and continuous delivery of AI models.
+* **Stack:** Docker, CI/CD pipelines, Python, Cloud Infrastructure
+
+### 🧠 NLP Resume Intelligence & Matching Engine
+An AI-driven parsing platform using Natural Language Processing to analyze and match resumes against structured job descriptions.
+* **Stack:** Python, NLP, Streamlit, Cloud Deployment (Render)
+
 ### 🤖 Autonomous RL Decision & Control Environment
 A reinforcement learning framework developed using Proximal Policy Optimization (PPO) to train autonomous decision-making agents inside simulated environments.
 * **Stack:** Python, Stable Baselines 3, ROS 2, Gazebo
