@@ -18,13 +18,13 @@ I am a software engineer and developer specializing in **AI/ML, Intelligent Syst
 ## 🛠️ Tech Stack & Capabilities
 
 ### Languages & Core
-Python • C++ • C • JavaScript / TypeScript • SQL • Bash • Linux (Ubuntu)
+Python • C++ • C • JavaScript / TypeScript • SQL • JAVA • Linux (Ubuntu) 
 
 ### AI, ML & Data Science
 PyTorch • TensorFlow • LangChain • LangGraph • Stable Baselines 3 • OpenCV • Scikit-learn
 
 ### Software, Cloud & DevOps
-Docker • CircleCI • Jenkins • Git & GitHub • Streamlit • REST APIs • n8n Automation
+Docker • CircleCI • Jenkins • Git & GitHub • Streamlit 
 
 ### Systems & Edge Frameworks
 ROS 2 • Gazebo • RTOS & Embedded C (STM32) • Serial Protocols (UART, SPI, I2C)
@@ -77,6 +77,7 @@ An end-to-end connected system bridging wireless communication with microcontrol
 - **LinkedIn:** https://www.linkedin.com/in/vignesh200624/
 - **Email:** vicky20062406@gmail.com
 - **portfolio:** https://vigneshkct.netlify.app/
+- **Leetcode:** https://leetcode.com/u/vignesh242006/
 
 ---
 
